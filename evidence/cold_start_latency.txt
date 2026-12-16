@@ -1,0 +1,2 @@
+Idle / Cold-Start HTTP trigger latency: 5.83s (Total orchestration: 12.55s)
+Immediate Warm HTTP trigger latency:    21.54s (Total orchestration: 27.59s)

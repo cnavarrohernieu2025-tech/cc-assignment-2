@@ -1,0 +1,65 @@
+{
+  "file_name": "sales.csv",
+  "processed_at_utc": "2026-12-16T17:44:17.258123+00:00",
+  "chunk_size": 100,
+  "chunks_processed": 100,
+  "total_rows": 10000,
+  "total_revenue": 2515719.84,
+  "average_order_value": 251.57,
+  "by_country": {
+    "FR": {
+      "orders": 1278,
+      "revenue": 338680.67
+    },
+    "IT": {
+      "orders": 1232,
+      "revenue": 311998.73
+    },
+    "ES": {
+      "orders": 1228,
+      "revenue": 311061.88
+    },
+    "US": {
+      "orders": 1282,
+      "revenue": 320830.02
+    },
+    "PT": {
+      "orders": 1238,
+      "revenue": 312909.38
+    },
+    "UK": {
+      "orders": 1233,
+      "revenue": 306202.8
+    },
+    "MX": {
+      "orders": 1252,
+      "revenue": 306461.21
+    },
+    "DE": {
+      "orders": 1257,
+      "revenue": 307575.15
+    }
+  },
+  "by_category": {
+    "books": {
+      "orders": 1998,
+      "revenue": 499189.95
+    },
+    "electronics": {
+      "orders": 2048,
+      "revenue": 509703.04
+    },
+    "toys": {
+      "orders": 1942,
+      "revenue": 489710.63
+    },
+    "food": {
+      "orders": 1984,
+      "revenue": 507173.03
+    },
+    "clothing": {
+      "orders": 2028,
+      "revenue": 509943.19
+    }
+  }
+}
